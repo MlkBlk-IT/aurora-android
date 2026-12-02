@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 360" width="1400" height="360" role="img" aria-labelledby="t d">
+  <title id="t">Aurora — Native Android Command Center for Hermes Agent</title>
+  <desc id="d">Aurora v1.4.0 Preview: Kotlin + Jetpack Compose, iOS Premium Glass Light &amp; Dark, SSE Streaming, Inline Approvals, 100% Self-Hosted</desc>
+  <defs>
+    <style>
+      .orb1 { animation: driftA 11s ease-in-out infinite; transform-origin: 1160px 55px; }
+      .orb2 { animation: driftB 13s ease-in-out infinite; transform-origin: 1290px 300px; }
+      .orb3 { animation: driftA 15s ease-in-out infinite reverse; transform-origin: 980px 330px; }
+      .orb4 { animation: driftB 10s ease-in-out infinite; transform-origin: 1020px 70px; }
+      .pulse { animation: lp 2.2s ease-in-out infinite; transform-origin: 108px 67px; }
+      .ringSpin { animation: spin 16s linear infinite; transform-origin: 1185px 180px; }
+      .sheen { animation: sweep 8.5s cubic-bezier(.4,0,.2,1) infinite; }
+      @keyframes driftA { 0%,100%{transform:translate(0,0) scale(1);opacity:.38;} 50%{transform:translate(-14px,10px) scale(1.07);opacity:.50;} }
+      @keyframes driftB { 0%,100%{transform:translate(0,0) scale(1);opacity:.30;} 50%{transform:translate(12px,-10px) scale(1.08);opacity:.42;} }
+      @keyframes lp { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:.4;transform:scale(.8);} }
+      @keyframes spin { from{transform:rotate(0deg);} to{transform:rotate(360deg);} }
+      @keyframes sweep { 0%,68%{transform:translateX(-260px);opacity:0;} 78%{opacity:.14;} 96%{transform:translateX(1660px);opacity:0;} 100%{transform:translateX(1660px);opacity:0;} }
+      @media (prefers-reduced-motion: reduce) { .orb1,.orb2,.orb3,.orb4,.pulse,.ringSpin,.sheen { animation: none !important; } }
+    </style>
+    <clipPath id="clip"><rect width="1400" height="360" rx="36"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b14"/>
+      <stop offset=".55" stop-color="#0b162c"/>
+      <stop offset="1" stop-color="#102347"/>
+    </linearGradient>
+    <linearGradient id="rgby" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff4a3d"/>
+      <stop offset=".33" stop-color="#ffc61a"/>
+      <stop offset=".66" stop-color="#6be04b"/>
+      <stop offset="1" stop-color="#2fa2ff"/>
+    </linearGradient>
+    <linearGradient id="rgbyRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2fa2ff"/>
+      <stop offset=".33" stop-color="#6be04b"/>
+      <stop offset=".66" stop-color="#ffc61a"/>
+      <stop offset="1" stop-color="#ff4a3d"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".11"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".03"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#2fa2ff" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="wordmark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d8e7ff"/>
+    </linearGradient>
+    <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#ffffff" fill-opacity=".13"/>
+    </pattern>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="48"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1400" height="360" fill="url(#bg)"/>
+    <rect width="1400" height="360" fill="url(#dots)"/>
+    <circle class="orb1" cx="1160" cy="55" r="170" fill="#2fa2ff" opacity=".36" filter="url(#blur)"/>
+    <circle class="orb2" cx="1290" cy="300" r="155" fill="#6be04b" opacity=".28" filter="url(#blur)"/>
+    <circle class="orb3" cx="980" cy="330" r="140" fill="#ffc61a" opacity=".22" filter="url(#blur)"/>
+    <circle class="orb4" cx="1020" cy="70" r="110" fill="#ff4a3d" opacity=".22" filter="url(#blur)"/>
+    <polygon class="sheen" points="0,0 120,0 30,360 -90,360" fill="url(#sheenGrad)"/>
+    <rect y="350" width="1400" height="10" fill="url(#rgby)"/>
+  </g>
+  <rect x="1" y="1" width="1398" height="358" rx="35" fill="none" stroke="url(#edge)" stroke-width="1.6"/>
+
+  <!-- Right Glass Orb / Device Emblem -->
+  <g>
+    <circle class="ringSpin" cx="1185" cy="180" r="98" fill="none" stroke="url(#rgbyRing)" stroke-width="5.5" stroke-dasharray="155 24 140 24"/>
+    <circle cx="1185" cy="180" r="82" fill="rgba(12,18,32,0.82)" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+    <!-- 4-point Aurora AI Sparkle -->
+    <path d="M1185 132 Q1185 180 1233 180 Q1185 180 1185 228 Q1185 180 1137 180 Q1185 180 1185 132 Z" fill="#ffffff"/>
+    <path d="M1146 146 Q1146 157 1157 157 Q1146 157 1146 168 Q1146 157 1135 157 Q1146 157 1146 146 Z" fill="#6be04b"/>
+    <path d="M1224 202 Q1224 214 1236 214 Q1224 214 1224 226 Q1224 214 1212 214 Q1224 214 1224 202 Z" fill="#2fa2ff"/>
+  </g>
+
+  <g font-family="Inter,'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,Arial,sans-serif">
+    <!-- Top-left live pill -->
+    <rect x="88" y="50" width="388" height="34" rx="17" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
+    <circle cx="108" cy="67" r="7.5" fill="#6be04b" fill-opacity=".22"/>
+    <circle class="pulse" cx="108" cy="67" r="4.2" fill="#6be04b"/>
+    <text x="126" y="72.5" font-size="13.5" font-weight="700" letter-spacing="1.8" fill="#ffffff">PUBLIC PREVIEW · ANDROID 12–16</text>
+
+    <!-- Wordmark -->
+    <text x="86" y="174" font-size="94" font-weight="800" letter-spacing="-2.4" fill="url(#wordmark)">AURORA</text>
+    <text x="488" y="174" font-size="30" font-weight="700" fill="#6be04b">v1.4</text>
+
+    <!-- Subtitle -->
+    <text x="88" y="218" font-size="24" font-weight="500" fill="#cbd5e1">Native Android command center for Hermes Agent · 100% self-hosted</text>
+
+    <!-- Capability Pills -->
+    <rect x="88" y="252" width="194" height="40" rx="20" fill="url(#glass)" stroke="rgba(47,162,255,0.50)" stroke-width="1.2"/>
+    <circle cx="110" cy="272" r="4.8" fill="#2fa2ff"/>
+    <text x="126" y="277.5" font-size="15.5" font-weight="600" fill="#eaf1ff">Kotlin + Compose</text>
+
+    <rect x="296" y="252" width="212" height="40" rx="20" fill="url(#glass)" stroke="rgba(107,224,75,0.50)" stroke-width="1.2"/>
+    <circle cx="318" cy="272" r="4.8" fill="#6be04b"/>
+    <text x="334" y="277.5" font-size="15.5" font-weight="600" fill="#eaf1ff">SSE + Inline Guards</text>
+
+    <rect x="522" y="252" width="214" height="40" rx="20" fill="url(#glass)" stroke="rgba(255,198,26,0.50)" stroke-width="1.2"/>
+    <circle cx="544" cy="272" r="4.8" fill="#ffc61a"/>
+    <text x="560" y="277.5" font-size="15.5" font-weight="600" fill="#eaf1ff">iOS Premium Glass</text>
+
+    <rect x="750" y="252" width="204" height="40" rx="20" fill="url(#glass)" stroke="rgba(255,74,61,0.50)" stroke-width="1.2"/>
+    <circle cx="772" cy="272" r="4.8" fill="#ff4a3d"/>
+    <text x="788" y="277.5" font-size="15.5" font-weight="600" fill="#eaf1ff">Zero 3rd-Party Cloud</text>
+
+    <text x="88" y="328" font-size="13.5" font-weight="600" letter-spacing="2" fill="#8fa8d8">MALIK BELKACEMI · MLKBLK-IT · MONTRÉAL · ALL RIGHTS RESERVED</text>
+  </g>
+</svg>

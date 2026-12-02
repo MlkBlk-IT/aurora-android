@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 320" width="1400" height="320" role="img" aria-labelledby="t d">
+  <title id="t">Aurora Self-Hosted Architecture</title>
+  <desc id="d">Aurora Android connects directly over USB/HTTPS or through a self-hosted blind E2E AES-256-GCM relay to Hermes Agent</desc>
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d1a"/>
+      <stop offset="1" stop-color="#101f3d"/>
+    </linearGradient>
+    <linearGradient id="rgbyLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2fa2ff"/>
+      <stop offset=".5" stop-color="#6be04b"/>
+      <stop offset="1" stop-color="#ffc61a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="320" rx="28" fill="url(#abg)" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+
+  <g font-family="Inter,'Segoe UI',system-ui,Arial,sans-serif">
+    <text x="56" y="48" font-size="14" font-weight="700" letter-spacing="2" fill="#94a3b8">ZERO-KNOWLEDGE · 100% SELF-HOSTED ARCHITECTURE</text>
+
+    <!-- Node 1: Aurora Phone -->
+    <rect x="56" y="84" width="330" height="184" rx="22" fill="rgba(47,162,255,0.10)" stroke="#2fa2ff" stroke-width="1.6"/>
+    <text x="82" y="122" font-size="22" font-weight="800" fill="#ffffff">Aurora Android</text>
+    <text x="82" y="148" font-size="14" fill="#93c5fd">Kotlin · Jetpack Compose · API 31–36</text>
+    <text x="82" y="182" font-size="13.5" fill="#cbd5e1">• Hardware Android Keystore (AES-256)</text>
+    <text x="82" y="206" font-size="13.5" fill="#cbd5e1">• Native SSE, Markdown, Voice &amp; TTS</text>
+    <text x="82" y="230" font-size="13.5" fill="#cbd5e1">• Inline Command Approval Guard</text>
+    <text x="82" y="254" font-size="13.5" fill="#cbd5e1">• Share-to-Aurora &amp; Prompt Shortcuts</text>
+
+    <!-- Connector Arrow 1 -->
+    <line x1="386" y1="176" x2="532" y2="176" stroke="url(#rgbyLine)" stroke-width="3" stroke-dasharray="8 6"/>
+    <polygon points="532,169 546,176 532,183" fill="#6be04b"/>
+    <text x="466" y="160" font-size="12.5" font-weight="700" text-anchor="middle" fill="#6be04b">WSS + E2E</text>
+    <text x="466" y="198" font-size="11.5" text-anchor="middle" fill="#94a3b8">AES-256-GCM</text>
+
+    <!-- Node 2: Self-Hosted Relay -->
+    <rect x="548" y="84" width="316" height="184" rx="22" fill="rgba(107,224,75,0.09)" stroke="#6be04b" stroke-width="1.6"/>
+    <text x="574" y="122" font-size="22" font-weight="800" fill="#ffffff">Aurora-Relay</text>
+    <text x="574" y="148" font-size="14" fill="#86efac">Self-Hosted Go Binary (Phase 2)</text>
+    <text x="574" y="182" font-size="13.5" fill="#cbd5e1">• Blind WebSocket forwarder</text>
+    <text x="574" y="206" font-size="13.5" fill="#cbd5e1">• Zero storage, zero plaintext</text>
+    <text x="574" y="230" font-size="13.5" fill="#cbd5e1">• Both peers dial OUT (0 open PC ports)</text>
+    <text x="574" y="254" font-size="13.5" fill="#cbd5e1">• Runs on your own home server</text>
+
+    <!-- Connector Arrow 2 -->
+    <line x1="864" y1="176" x2="1010" y2="176" stroke="url(#rgbyLine)" stroke-width="3" stroke-dasharray="8 6"/>
+    <polygon points="1010,169 1024,176 1010,183" fill="#ffc61a"/>
+    <text x="944" y="160" font-size="12.5" font-weight="700" text-anchor="middle" fill="#ffc61a">Outbound WSS</text>
+    <text x="944" y="198" font-size="11.5" text-anchor="middle" fill="#94a3b8">Loopback Bearer</text>
+
+    <!-- Node 3: PC + Hermes -->
+    <rect x="1026" y="84" width="318" height="184" rx="22" fill="rgba(255,198,26,0.09)" stroke="#ffc61a" stroke-width="1.6"/>
+    <text x="1052" y="122" font-size="22" font-weight="800" fill="#ffffff">Hermes Agent PC</text>
+    <text x="1052" y="148" font-size="14" fill="#fde68a">api_server on 127.0.0.1:8642</text>
+    <text x="1052" y="182" font-size="13.5" fill="#cbd5e1">• API key never leaves the PC</text>
+    <text x="1052" y="206" font-size="13.5" fill="#cbd5e1">• Real sessions &amp; SSE streaming</text>
+    <text x="1052" y="230" font-size="13.5" fill="#cbd5e1">• MCP toolsets &amp; model router</text>
+    <text x="1052" y="254" font-size="13.5" fill="#cbd5e1">• Direct USB (adb reverse) also supported</text>
+
+    <text x="56" y="298" font-size="12" fill="#64748b">No Firebase · No Cloudflare Tunnel required · No Tailscale required · No third-party cloud telemetry</text>
+  </g>
+</svg>
