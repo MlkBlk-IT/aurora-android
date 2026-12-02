@@ -107,7 +107,7 @@ Every screenshot below is an unedited `screencap` captured directly from a physi
 
 ## Feedback & Contact
 
-Built by **Malik Belkacemi ([MlkBlk-IT](https://github.com/MlkBlk-IT))** in Montréal, Canada — 100% self-taught, `$0` budget, CPU-only workstation.  
+Designed & orchestrated by **Malik Belkacemi ([MlkBlk-IT](https://github.com/MlkBlk-IT))** — IT student & hybrid AI systems/product builder in Montréal (CPU-only, `$0` budget, AI-assisted & runtime-verified).  
 Open an [Issue](https://github.com/MlkBlk-IT/aurora-android/issues) with ideas, feature requests, or questions.
 
 ## License
