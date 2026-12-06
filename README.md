@@ -12,16 +12,20 @@
 Built from scratch in **Kotlin + Jetpack Compose** with an **iOS Premium Glass** design system (Light & Dark), native SSE token streaming, inline command approvals, and a **100% self-hosted, zero third-party** architecture.
 
 <p>
-  <img src="https://img.shields.io/badge/Version-v1.4.0--preview-6be04b?style=for-the-badge&labelColor=080d1a" alt="v1.4.0 preview" />
-  <img src="https://img.shields.io/badge/Android-12%E2%80%9316_(API_31--36)-2fa2ff?style=for-the-badge&logo=android&logoColor=white&labelColor=080d1a" alt="Android 12-16" />
-  <img src="https://img.shields.io/badge/Kotlin_2.1_+_Compose-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=080d1a" alt="Kotlin Compose" />
-  <img src="https://img.shields.io/badge/Zero_3rd--Party_Cloud-ffc61a?style=for-the-badge&labelColor=080d1a" alt="Zero 3rd-party" />
-  <img src="https://img.shields.io/badge/License-All_Rights_Reserved-ff4a3d?style=for-the-badge&labelColor=080d1a" alt="All Rights Reserved" />
-  <a href="https://github.com/MlkBlk-IT/aurora-android/releases"><img src="https://img.shields.io/github/downloads/MlkBlk-IT/aurora-android/total?style=for-the-badge&logo=github&label=Downloads&labelColor=0b1f4d&color=22c55e" alt="Downloads" /></a>
-  <a href="https://github.com/MlkBlk-IT/aurora-android"><img src="https://komarev.com/ghpvc/?username=MlkBlk-IT-aurora-android&style=for-the-badge&color=0ea5e9&label=PAGE+VIEWS&labelColor=0b1f4d" alt="Page Views" /></a>
+  <img src="https://img.shields.io/badge/Version-v1.4.0--preview-6be04b?style=for-the-badge&labelColor=0b1f4d" alt="v1.4.0 preview" />
+  <img src="https://img.shields.io/badge/Android-12%E2%80%9316_(API_31--36)-2fa2ff?style=for-the-badge&logo=android&logoColor=white&labelColor=0b1f4d" alt="Android 12-16" />
+  <img src="https://img.shields.io/badge/Kotlin_2.1_+_Compose-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=0b1f4d" alt="Kotlin Compose" />
+  <img src="https://img.shields.io/badge/Zero_3rd--Party_Cloud-ffc61a?style=for-the-badge&labelColor=0b1f4d" alt="Zero 3rd-party" />
+  <img src="https://img.shields.io/badge/License-All_Rights_Reserved-ff4a3d?style=for-the-badge&labelColor=0b1f4d" alt="All Rights Reserved" />
+  <a href="https://github.com/MlkBlk-IT/aurora-android/releases"><img src="https://img.shields.io/github/downloads/MlkBlk-IT/aurora-android/total?style=for-the-badge&logo=github&label=Downloads&labelColor=0b1f4d&color=34a853" alt="Downloads" /></a>
+  <a href="https://github.com/MlkBlk-IT/aurora-android"><img src="https://komarev.com/ghpvc/?username=MlkBlk-IT-aurora-android&style=for-the-badge&color=4285f4&label=PAGE+VIEWS&labelColor=0b1f4d" alt="Page Views" /></a>
 </p>
 
 </div>
+
+> **Part of the [MLKBLK-IT ecosystem](https://github.com/MlkBlk-IT)** — local-first AI infrastructure, native apps & security, CPU-only, `$0` budget, runtime-verified.
+>
+> **Ecosystem:** [ACT-AI](https://github.com/MlkBlk-IT/ACT-AI) · [Aurora](https://github.com/MlkBlk-IT/aurora-android) · [Smart RAM Booster](https://github.com/MlkBlk-IT/smart-ram-booster) · [Hermes](https://github.com/MlkBlk-IT/hermes-environment) · [KYRX](https://github.com/MlkBlk-IT/kyrx) · [IcyLoom](https://github.com/MlkBlk-IT/icy-loom) · [Osiris](https://github.com/MlkBlk-IT/osiris) · [IcyCache](https://github.com/MlkBlk-IT/icycache)
 
 > **Public Preview Showcase (Proprietary Source)**  
 > This repository is the official **public preview & engineering showcase** for **Aurora**. Source code is kept private (`All Rights Reserved` — see [LICENSE](LICENSE)) while the mobile app and self-hosted `Aurora-Relay` backend are finalized for a **free public release**.
