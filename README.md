@@ -17,6 +17,8 @@ Built from scratch in **Kotlin + Jetpack Compose** with an **iOS Premium Glass**
   <img src="https://img.shields.io/badge/Kotlin_2.1_+_Compose-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=080d1a" alt="Kotlin Compose" />
   <img src="https://img.shields.io/badge/Zero_3rd--Party_Cloud-ffc61a?style=for-the-badge&labelColor=080d1a" alt="Zero 3rd-party" />
   <img src="https://img.shields.io/badge/License-All_Rights_Reserved-ff4a3d?style=for-the-badge&labelColor=080d1a" alt="All Rights Reserved" />
+  <a href="https://github.com/MlkBlk-IT/aurora-android/releases"><img src="https://img.shields.io/github/downloads/MlkBlk-IT/aurora-android/total?style=for-the-badge&logo=github&label=Downloads&labelColor=0b1f4d&color=22c55e" alt="Downloads" /></a>
+  <a href="https://github.com/MlkBlk-IT/aurora-android"><img src="https://komarev.com/ghpvc/?username=MlkBlk-IT-aurora-android&style=for-the-badge&color=0ea5e9&label=PAGE+VIEWS&labelColor=0b1f4d" alt="Page Views" /></a>
 </p>
 
 </div>
